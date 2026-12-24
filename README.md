@@ -7,6 +7,8 @@
 someone from the future who tried to prevent calamity by time traveling to the past and tried to weave a timeline that shouldn’t happening  in the first place.
 This game offers challange to those who want to try it.
 
+![A Lil Preview](Assets/Screenshots/time-weaver.gif)
+
 ## Library & Tools Used
 * [Python](https://www.python.org/)
 * [Pygame-Community Edition](https://pypi.org/project/pygame-ce/)
